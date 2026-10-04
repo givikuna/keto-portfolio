@@ -1,6 +1,3 @@
-node_modules
 .direnv
-.vscode
-repomix-output.xml
-package-lock.json
-.env
+
+node_modules
